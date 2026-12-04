@@ -1,0 +1,15 @@
+﻿Metric,Value
+original_rows,10194
+total_rows,10194
+total_columns,26
+empty_rows_removed,0
+duplicates_detected,0
+duplicates_removed,0
+duplicate_rows,0
+duplicate_removal_enabled,False
+nonpositive_quantities,0
+negative_quantities,0
+zero_quantities,0
+nonpositive_sales,0
+negative_sales,0
+zero_sales,0

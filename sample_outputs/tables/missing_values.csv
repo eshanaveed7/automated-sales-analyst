@@ -1,0 +1,27 @@
+﻿Column,Missing Values
+row_id,0
+order_id,0
+order_date,0
+ship_date,0
+ship_mode,0
+customer_id,0
+customer_name,0
+segment,0
+country/region,0
+city,0
+state/province,0
+postal_code,0
+region,0
+product_id,0
+category,0
+sub_category,0
+product_name,0
+sales,0
+quantity,0
+discount,0
+profit,0
+order_year,0
+order_month,0
+new_order_flag,0
+year,0
+month,0
