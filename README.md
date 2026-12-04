@@ -110,9 +110,16 @@ Sample reports, analytical outputs, and screenshots demonstrate the functionalit
 
 ## Commercial Availability
 
-Automated Sales Analyst v1.0.0 has been submitted to the Agensi marketplace for review.
+Automated Sales Analyst v1.0.0 has successfully passed marketplace review and is officially available on Agensi.
 
-The marketplace link will be added following approval.
+- **Status:** Approved and Published
+- **Marketplace:** Agensi
+- **Price:** $9.99 (one-time purchase)
+- **Version:** 1.0.0
+
+[View and Purchase Automated Sales Analyst](https://www.agensi.io/skills/automated-sales-analyst)
+
+This repository serves as a public portfolio showcase. The complete commercial source code is maintained separately in a private repository.
 
 ## Source Code Availability
 
